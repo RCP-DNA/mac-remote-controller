@@ -59,10 +59,15 @@ This project is part of a broader, AI-assisted development practice that spans b
 - Being tuned on real devices for latency and for how natural the touch handling feels.
 - Display language: English first; Japanese and other languages are planned.
 
-## Media
+## Screenshots
 
-- Screenshots: coming soon
-- Demo video: coming soon
+| iPhone trackpad | Keyboard |
+|:---:|:---:|
+| ![iPhone trackpad screen with the touch surface and on-screen mouse buttons](screenshots/trackpad.png) | ![iPhone keyboard screen with keys, modifiers, symbols, and function keys](screenshots/keyboard.png) |
+| **Pairing** | **Mac companion** |
+| ![Pairing confirmation screen showing the numbers to compare on the iPhone and the Mac](screenshots/pairing.png) | ![Mac companion app showing the connection status with the iPhone](screenshots/mac-companion.png) |
+
+**Demo video:** [Watch the demo](screenshots/demo.mp4)
 
 ## Source availability
 
