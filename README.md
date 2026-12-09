@@ -69,7 +69,7 @@ The layout mirrors when you switch Hand between L and R.
 
 ### Shortcut keys
 
-![Shortcut keys panel with punctuation keys, Space, parentheses, and a grid of Command shortcuts such as Command+Q, Command+C, and Command+V, with Swipe left to close at the bottom](screenshots/shortcut-keys.png)
+![Shortcut keys panel with punctuation keys, Space, parentheses, and a grid of Command shortcuts such as Command+Q, Command+C, and Command+V, in the left-handed layout, with Swipe right to close at the bottom](screenshots/shortcut-keys.png)
 
 ### Snap settings
 
