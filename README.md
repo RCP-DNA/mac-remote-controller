@@ -67,14 +67,16 @@ This project is part of a broader, AI-assisted development practice that spans b
 
 The layout mirrors when you switch Hand between L and R.
 
+### Shortcut keys
+
+![Shortcut keys panel with punctuation keys, Space, parentheses, and a grid of Command shortcuts such as Command+Q, Command+C, and Command+V, with Swipe left to close at the bottom](screenshots/shortcut-keys.png)
+
 <!--
 Placeholders: uncomment once the files are added to screenshots/.
 
-| iPhone trackpad | Keyboard |
-|:---:|:---:|
-| ![iPhone trackpad screen with the touch surface and on-screen mouse buttons](screenshots/trackpad.png) | ![iPhone keyboard screen with keys, modifiers, symbols, and function keys](screenshots/keyboard.png) |
-| **Pairing** | **Mac companion** |
-| ![Pairing confirmation screen showing the numbers to compare on the iPhone and the Mac](screenshots/pairing.png) | ![Mac companion app showing the connection status with the iPhone](screenshots/mac-companion.png) |
+| iPhone trackpad | Pairing | Mac companion |
+|:---:|:---:|:---:|
+| ![iPhone trackpad screen with the touch surface and on-screen mouse buttons](screenshots/trackpad.png) | ![Pairing confirmation screen showing the numbers to compare on the iPhone and the Mac](screenshots/pairing.png) | ![Mac companion app showing the connection status with the iPhone](screenshots/mac-companion.png) |
 
 **Demo video:** [Watch the demo](screenshots/demo.mp4)
 -->
