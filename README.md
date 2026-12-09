@@ -15,7 +15,7 @@ This repository is a **showcase only**: an overview of what the app does and how
 - **Connection feedback** – the iPhone shows signal strength and response delay, so you can tell when a link is weak.
 - **Safe first-time pairing** – the first connection asks you to confirm matching numbers on both devices before anything is accepted.
 - **Made for the couch** – designed to stay connected and keep a drag going from a few meters away, not only at arm's length.
-- **Left-handed first** – developed left-handed first, with a switchable layout for right-handed use.
+- Developed left-handed first, with a switchable layout for right-handed use.
 
 ## How it fits together
 
