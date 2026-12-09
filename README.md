@@ -61,6 +61,15 @@ This project is part of a broader, AI-assisted development practice that spans b
 
 ## Screenshots
 
+| Right-handed layout | Left-handed layout |
+|:---:|:---:|
+| ![Main control screen in the right-handed layout, with the dictation button and scroll bar on the right and the side drawer tab on the left](screenshots/controller-right-handed.png) | ![Main control screen in the left-handed layout, with the dictation button and scroll bar on the left and the side drawer tab on the right](screenshots/controller-left-handed.png) |
+
+The layout mirrors when you switch Hand between L and R.
+
+<!--
+Placeholders: uncomment once the files are added to screenshots/.
+
 | iPhone trackpad | Keyboard |
 |:---:|:---:|
 | ![iPhone trackpad screen with the touch surface and on-screen mouse buttons](screenshots/trackpad.png) | ![iPhone keyboard screen with keys, modifiers, symbols, and function keys](screenshots/keyboard.png) |
@@ -68,6 +77,7 @@ This project is part of a broader, AI-assisted development practice that spans b
 | ![Pairing confirmation screen showing the numbers to compare on the iPhone and the Mac](screenshots/pairing.png) | ![Mac companion app showing the connection status with the iPhone](screenshots/mac-companion.png) |
 
 **Demo video:** [Watch the demo](screenshots/demo.mp4)
+-->
 
 ## Source availability
 
