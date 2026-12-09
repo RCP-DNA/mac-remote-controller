@@ -71,6 +71,12 @@ The layout mirrors when you switch Hand between L and R.
 
 ![Shortcut keys panel with punctuation keys, Space, parentheses, and a grid of Command shortcuts such as Command+Q, Command+C, and Command+V, with Swipe left to close at the bottom](screenshots/shortcut-keys.png)
 
+### Snap settings
+
+![Snap settings with Strength and Distance selectors from 1 to 5, a Follow speed toggle, and a toggle to skip the top-left corner near buttons](screenshots/snap-settings.png)
+
+Pointer snapping has adjustable strength and distance, and it can follow the pointer's speed.
+
 <!--
 Placeholders: uncomment once the files are added to screenshots/.
 
