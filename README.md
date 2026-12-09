@@ -49,6 +49,10 @@ flowchart LR
 - Apple's native Bluetooth, local-network, and Quartz event frameworks
 - Requires iOS 16+ and macOS 13+
 
+## Development context
+
+This project is part of a broader, AI-assisted development practice that spans both software and hardware. The iOS and Mac apps were built with Grok Build orchestrating Xcode. The same Grok Build workflow is also used to develop firmware for BLE microcontroller boards, for an in-progress handheld electronics device that controls the iPhone app over BLE.
+
 ## Status
 
 - **In development.** Not yet on the App Store or TestFlight.
